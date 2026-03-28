@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin va Padding Diagrammasi</title>
+    <style>
+        /* Umumiy sahifa dizayni (Dark Olive background) */
+        body {
+            background-color: #2F4F4F; /* To'q zaytun yashil fon */
+            color: #000;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Sarlavha bloki (Dark Red background) */
+        .page-title {
+            background-color: #3B1C1C; /* To'q qizilish-jigarrang fon */
+            color: white;
+            padding: 10px 40px;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Asosiy diagramma bloki (Bu ham Margin, ham Paddingni ko'rsatadi) */
+        .box-model-container {
+            /* 1. MARGIN: Bu blokni sahifa markaziga surib, green fondan ajratadi */
+            margin: 20px; 
+
+            /* 2. BORDER (TASHQI): Rasmdagi qizil chiziq */
+            border: 8px solid red; 
+
+            /* Asosiy blokning o'lchami */
+            max-width: 600px;
+            box-sizing: border-box; /* padding va border kenglik ichiga kiradi */
+        }
+
+        /* Ichki Border (Rasmda qora hoshiya) */
+        .inner-border {
+            border: 8px solid black;
+        }
+
+        /* Ichki Content (Turkuaz fon) */
+        .content-area {
+            background-color: #40E0D0; /* Turkuaz fon */
+            padding: 0; /* Ichkarida qo'shimcha joy kerakmas, matnlar o'zi padding qilinadi */
+        }
+
+        /* Har bir matn bloki (Yuqori va Pastki) */
+        .text-block {
+            padding: 20px; /* Matnning turkuaz chekkasidan masofasi (Padding) */
+            line-height: 1.4;
+        }
+
+        /* Sarlavha matni: Model qismlarining tavsifi */
+        .block-header {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Ta'riflar ro'yxati */
+        .description-list p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Atamalarni qalin qilib ko'rsatish */
+        .term {
+            font-weight: bold;
+        }
+
+        /* Matn bloklari orasidagi ajratish */
+        .text-block + .text-block {
+            border-top: 1px solid rgba(0,0,0,0.1); /* Judayam nozik chiziq */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-title">
+        Margin vs Padding
+    </div>
+
+    <div class="box-model-container">
+        <div class="inner-border">
+            <div class="content-area">
+                
+                <div class="text-block">
+                    <span class="block-header">Model qismlarining tavsifi:</span>
+                    <div class="description-list">
+                        <p><span class="term">Content</span> - blokning kontenti yani matn va rasmlar joylashadigan qismi.</p>
+                        <p><span class="term">Padding</span> - Content atrofidagi sohani tozalovchi shaffof qism.</p>
+                        <p><span class="term">Border</span> - Content va Padding atrofidagi hoshiya.</p>
+                        <p><span class="term">Margin</span> - Border atrofidagi sohani tozalovchi shaffof qism.</p>
+                    </div>
+                </div>
+
+                <div class="text-block">
+                    <span class="block-header">Model qismlarining tavsifi:</span>
+                    <div class="description-list">
+                        <p><span class="term">Content</span> - blokning kontenti yani matn va rasmlar joylashadigan qismi.</p>
+                        <p><span class="term">Padding</span> - Content atrofidagi sohani tozalovchi shaffof qism.</p>
+                        <p><span class="term">Border</span> - Content va Padding atrofidagi hoshiya.</p>
+                        <p><span class="term">Margin</span> - Border atrofidagi sohani tozalovchi shaffof qism.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
